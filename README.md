@@ -98,3 +98,17 @@ Dockerfile, requirements.txt, pytest.ini
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Run without building (extra credit)
+
+A prebuilt image is published to the GitHub Container Registry:
+
+```bash
+docker run --rm -v "$(pwd)/output:/app/output" ghcr.io/elliehawkins/penguins-etl:v1.0
+```
+
+Run the tests with the same image:
+
+```bash
+docker run --rm ghcr.io/elliehawkins/penguins-etl:v1.0 pytest -q
+```
